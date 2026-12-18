@@ -1,0 +1,55 @@
+.staff-workspace { display: grid; grid-template-columns: 224px minmax(0, 1fr); min-height: calc(100dvh - 140px); }
+.staff-sidebar { background: #203e32; color: #f4f1e8; padding: 28px 15px; }
+.staff-sidebar-title { padding: 0 11px 15px; font: 400 1.35rem var(--display); }
+.staff-sidebar nav { display: grid; gap: 4px; }
+.staff-sidebar nav a { display: block; font-size: .95rem; padding: 10px 11px; border-radius: 5px; }
+.staff-sidebar nav a:hover, .staff-sidebar nav a.staff-active { background: #355847; }
+.staff-sidebar nav a.staff-active { box-shadow: inset 3px 0 #d3b584; font-weight: 650; }
+.staff-main { padding: 27px clamp(16px, 4vw, 46px) 48px; min-width: 0; }
+.staff-property { display: flex; justify-content: space-between; gap: 16px; align-items: center; border-bottom: 1px solid var(--border); padding-bottom: 15px; margin-bottom: 26px; }
+.staff-property strong { display: block; font-size: 1rem; }
+.staff-property span { color: var(--muted); font-size: .9rem; }
+.staff-property label { min-width: min(220px, 45%); }
+.staff-title { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; margin-bottom: 16px; }
+.staff-title h1 { margin: 0; font: 400 clamp(2rem, 5vw, 3.1rem)/1.1 var(--display); letter-spacing: -.04em; }
+.staff-title .button-row { margin-top: 0; }
+.staff-subtitle { margin: 25px 0 12px; font: 400 1.7rem var(--display); }
+.staff-filter { max-width: 455px; margin: 0 0 13px; }
+.staff-add { margin: 0 0 13px; }
+.staff-success { color: #245840; border-color: #b7d0bb; background: #edf5eb; }
+.staff-table-box { overflow-x: auto; border: 1px solid var(--border); border-radius: 8px; background: var(--paper); }
+.staff-table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+.staff-table th, .staff-table td { text-align: left; padding: 13px 15px; vertical-align: top; }
+.staff-table th { background: #edf0e8; font-size: .88rem; color: #365345; white-space: nowrap; }
+.staff-table tr + tr { border-top: 1px solid #e7e9df; }
+.staff-table td small { display: block; font-size: .83rem; color: var(--muted); overflow-wrap: anywhere; min-width: 90px; }
+.staff-table .status { white-space: nowrap; }
+.table-actions { display: flex; flex-wrap: wrap; gap: 4px 12px; min-width: 84px; }
+.table-actions button { text-decoration: underline; text-underline-offset: .18em; color: #286047; font-size: .9rem; white-space: nowrap; }
+.staff-editor { max-width: 780px; padding: 20px; margin: 12px 0 19px; background: var(--paper); border: 1px solid var(--border); border-radius: 8px; }
+.staff-editor h2 { margin: 0 0 13px; font: 400 1.6rem var(--display); }
+.editor-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.editor-wide { grid-column: 1 / -1; overflow-wrap: anywhere; }
+.editor-grid textarea { width: 100%; padding: 8px 11px; border: 1px solid #cdd5c8; border-radius: 5px; background: #fafbf6; font-weight: 400; }
+.choice-group { display: grid; gap: 8px; }
+.choice-group label, .tax-row label:has([type="checkbox"]) { gap: 8px; }
+.tax-row { padding-block: 8px; border-bottom: 1px solid var(--border); }
+.staff-pagination { align-items: center; }
+.portal-credential-facts { overflow-wrap: anywhere; }
+.status-available, .status-completed, .status-resolved, .status-active { background: #e2eee0; color: #235138; }
+.status-inProgress, .status-cleaning, .status-scheduled { background: #f1e9d4; color: #6b521d; }
+.status-occupied { background: #e4ecf4; color: #2b4a6b; }
+.status-maintenance, .status-inactive { background: #f0e2dc; color: #783c2e; }
+@media (max-width: 740px) {
+  .staff-workspace { grid-template-columns: minmax(0, 1fr); }
+  .staff-sidebar { padding: 12px 15px; }
+  .staff-sidebar-title { padding: 0 4px 5px; }
+  .staff-sidebar nav { display: flex; flex-wrap: wrap; }
+  .staff-sidebar nav a { padding: 7px 8px; }
+  .staff-sidebar nav a.staff-active { box-shadow: inset 0 -2px #d3b584; }
+}
+@media (max-width: 480px) {
+  .editor-grid { grid-template-columns: minmax(0, 1fr); }
+  .site-header .header-inner:has(button) { flex-wrap: wrap; padding-block: 8px; gap: 6px; }
+  .site-header .header-inner:has(button) nav { flex-wrap: wrap; justify-content: flex-start; }
+}

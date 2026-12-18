@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+:root {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  color: #23342b;
+  background: #f7f5ef;
+  font-synthesis: none;
+  scrollbar-gutter: stable;
+  --ink: #23342b;
+  --forest: #264b3c;
+  --muted: #5e685f;
+  --border: #dedfd4;
+  --paper: #fffefb;
+  --accent: #c6a571;
+  --display: Georgia, "Times New Roman", serif;
+}
+
+@supports not (scrollbar-gutter: stable) {
+  :root { overflow-y: scroll; }
+}
+
+body { min-width: 320px; margin: 0; }
+a { text-decoration: none; color: inherit; }
+button, input, select { font: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: default; opacity: .65; }
+:focus-visible { outline: 3px solid #ab7f36; outline-offset: 3px; }
+::selection { color: #1d382c; background: #e9d8b3; }
